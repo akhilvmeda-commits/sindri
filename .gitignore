@@ -1,0 +1,14 @@
+# Node / VS Code build outputs
+node_modules/
+out/
+dist/
+.vscode-test/
+*.vsix
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Generated output (keep tests/expected, but not root HARDWARE.md)
+HARDWARE.md
+test/out/
