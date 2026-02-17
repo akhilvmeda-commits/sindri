@@ -2,7 +2,7 @@
 
 ## Summary
 - MCU: STM32H723ZGTx
-- Source: Downloads.ioc
+- Source: test/ioc/Downloads.ioc
 
 ## Pin Assignments
 | Key | Value |
